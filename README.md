@@ -1,6 +1,6 @@
 # AI-Based Network Intrusion Detection System (NIDS)
 
-An AI-driven Network Intrusion Detection System built on Kali Linux to identify malicious network traffic using machine learning techniques.
+An AI-driven Network Intrusion Detection System built on Kali Linux to detect malicious network traffic using machine learning techniques.
 
 ## Features
 - Network traffic analysis
@@ -16,7 +16,7 @@ An AI-driven Network Intrusion Detection System built on Kali Linux to identify 
 
 ## Dataset
 This project uses the CICIDS 2017 dataset.
-Due to size constraints, datasets are not included in this repository.
+Due to size constraints, datasets and PCAP files are not included in this repository.
 
 ## Status
-In progress.
+Initial project structure created. Model training and detection logic in progress.
